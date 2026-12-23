@@ -1,0 +1,11 @@
+
+Local one computer 1  use
+Centralised cvs  one central server
+Distributed version  vcs   full copy  github
+
+Repository(repo) – folder
+Git 
+Git hub  store or share  repositories
+
+Local repository
+Remote repository ( online)
